@@ -1,81 +1,59 @@
-# Caleb Payne | Final Web Development Project
+# Caleb Payne — Final Web Development Project (revision 2)
 
-A complete static website for the 26.7 final web development project. Six HTML pages, local Bootstrap CSS, a separate scratch stylesheet, supplied photographs, and an original single-file movie game. No server, API keys, or build process required.
+## Update your existing GitHub Pages website
 
-## Preview locally
+Repository: https://github.com/calebeeb/26.7-Final-Web-Development-Project---Caleb-Payne
+Website: https://calebeeb.github.io/26.7-Final-Web-Development-Project---Caleb-Payne/
 
-1. Extract the ZIP (do not open HTML files from inside the compressed folder).
-2. Open `index.html` in your browser. The professional pages work without an internet connection.
-3. Open `scratch.html` directly (the professional pages intentionally do not link to it). The embedded YouTube video and Tableau dashboard require internet access and may not work from a local `file://` URL.
-4. Click Play Movie Mystery. The game works without an internet connection. Saved scores depend on browser storage permissions; use the hosted page for the most reliable experience.
+1. Extract the ZIP. All site files are directly in the ZIP root; no nested folders are required.
+2. Open your existing repository, select the branch that GitHub Pages publishes (usually main), and navigate to the publishing root (usually the repository root).
+3. Select **Add file > Upload files**. Select every extracted file (not the ZIP and not the containing folder). Commit changes. Existing files with the same names will be updated. The `.nojekyll` file is optional for this static website; upload it if visible.
+4. Remove the old `projects.html` file in the publishing location (open it, choose Delete file from the file menu, then commit). Old `css/` and `images/` folders are no longer referenced; you may leave them until you confirm the revised site works. Do not delete the new root-level CSS and image files.
+5. Verify that `index.html`, `resume.html`, `contact.html`, `scratch.html`, `app.html`, `bootstrap.css`, `portfolio.css`, `scratch.css`, `favicon.svg`, `nice_photo_of_me.jpg`, `daily_bugle_lego.jpg`, and `family_picture.jpg` are all in the same published directory. Ensure capitalization matches exactly.
+6. Check Settings > Pages to confirm that the publishing branch and folder match where you uploaded these files. When GitHub reports deployment success, open the website and refresh with Ctrl+F5. Do not create a new repository.
 
-## Publish with GitHub Pages (free)
+## Page relationships (undergraduate assignment)
 
-1. Go to https://github.com and create an account. Sign in and verify your email.
-2. Create a new **public** repository named `final-web-project`. Do not add private files or your original résumé document.
-3. On the repository page, choose **Add file > Upload files** (or the upload link in an empty repository). Drag the *contents* of this extracted site folder, including `css` and `images`, into the upload area. Do not upload the ZIP or put the whole site inside another folder. Make sure `index.html`, `scratch.html`, `app.html`, `css/`, and `images/` appear at the repository root. Commit to `main`.
-4. Open repository **Settings > Pages**. Under Build and deployment, set Source to **Deploy from a branch**. Select `main` and `/(root)`, then Save.
-5. Open the URL shown by GitHub in the Pages settings once deployment succeeds. With the example repository name, the address will be `https://YOUR-USERNAME.github.io/final-web-project/`.
-6. Open the deployed scratch page and test the YouTube video, Tableau dashboard (interact with a mark or dashboard control), game link, back-to-top anchor, photos, and navigation. Test the email and LinkedIn links too. Check on mobile and desktop. Do not submit until the live checks pass.
-7. Submit the actual URLs your course requests. Example URLs (replace YOUR-USERNAME with your real account):
-   - Professional homepage: `https://YOUR-USERNAME.github.io/final-web-project/`
-   - Scratch page: `https://YOUR-USERNAME.github.io/final-web-project/scratch.html`
-   - AI game: `https://YOUR-USERNAME.github.io/final-web-project/app.html`
+- All five pages link directly to Home, Résumé, Contact, LEGO and Movie Mystery.
+- Home, résumé and contact: supplied Bootstrap CSS plus custom `portfolio.css` (Custom CSS 1).
+- LEGO scratch page: independent HTML, custom `scratch.css` (Custom CSS 2), no Bootstrap. Includes nested ordered/unordered lists, local images, anchors, custom background, font family/color and multiple styled divs, YouTube embed and interactive Tableau embeds. Links back to professional pages and to the app.
+- Movie Mystery: single HTML file with inline CSS and JavaScript. Links back to the scratch and professional pages. Original game functionality is preserved.
+- HTML résumé is a professional page. The separate graduate career page is not included because the user is an undergraduate.
 
-Official instructions: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site and https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+## Tableau dashboard
 
-## Site structure
+The Well Played detail explorer is the default, based on Denver Data Design's documented interactive detail sheet and filters. A second dashboard, LEGO Sets by Brian Moore, can be selected from the same live embed area. Both are external Tableau Public views; no screenshot substitutes for either visualization.
 
-- `index.html` — professional home page
-- `resume.html` — HTML résumé
-- `projects.html` — academic project descriptions; illustrations are schematic, not real charts or results
-- `contact.html` — email and LinkedIn links; no inactive form
-- `scratch.html` — independent LEGO hobby page, based on original hand-coded About Me material
-- `app.html` — Movie Mystery; HTML, CSS, and JavaScript in a single file
-- `css/bootstrap.css` — supplied Start Bootstrap Personal / Bootstrap 5.2.3 stylesheet (license header retained)
-- `css/portfolio.css` — professional customization
-- `css/scratch.css` — independent hand-coded scratch styling
-- `images/` — local photos and favicon
+- Fit to width: shows the 1600px canvas scaled to the available space.
+- Full size / scroll: native-size 1600px canvas with horizontal scrollbar and left/right controls.
+- Extra-wide / scroll: 2200px canvas for larger fixed-size dashboard layouts.
+- Open full dashboard: opens the selected visualization on Tableau Public if more room is needed.
 
-## Rubric audit
+On mobile, full-size scroll mode is the default for readability. The actual remote dashboard's published layout and functionality are controlled by its author. If a dashboard fails to load, switch to the alternate and test it.
 
-| Requirement | Evidence / status |
-|---|---|
-| Professional, readable appearance | Four responsive professional pages, navy and white palette, local Bootstrap and custom CSS |
-| Hosted online | PENDING: publish with GitHub Pages |
-| No broken content | 64 local references and anchors checked; external services require live testing after deployment |
-| Useful HTML résumé | `resume.html`: education, employment, volunteer work, skills, section navigation |
-| From-scratch HTML, not Bootstrap | `scratch.html` uses only `css/scratch.css` and original hobby material |
-| Nested ordered/unordered list | `scratch.html` collection section: `ol > li > ul` |
-| Non-theme image | Daily Bugle and supplied family photos |
-| Embedded YouTube video | Official LEGO designer video, iframe; verify playback live |
-| On-page anchor | Collection, video, data, family, Back to top |
-| Custom background | Scratch cream background defined in `css/scratch.css` |
-| Custom external stylesheet | `css/scratch.css` linked and applied |
-| At least 4 style definitions | Numerous named CSS selectors |
-| Font color | `body`, `.scratch-header`, `.kicker`, `h2`, etc. |
-| Font family | `body` uses Arial, Helvetica, sans-serif |
-| At least 3 styled divs | `.scratch-header`, `.stats-block`, `.content-block`, `.game-callout`, etc. |
-| Live interactive Tableau graph | Tableau Public iframe with embed and toolbar options; verify real interaction live |
-| Navigation to professional pages | Scratch header and footer link to home; header links to résumé |
-| Creative AI app | Movie Mystery: 40 films, 5 clues per movie, score, streak, difficulty filters, daily challenge and local saved scores |
-| Single-page app | All game HTML, CSS and JavaScript contained in `app.html` |
-| App linked from scratch | Header and bottom game callout |
-| Extra graduate-student page | Not applicable based on supplied undergraduate degree information |
+Sources:
+- https://denverdatadesign.com/projects/lego-data-analytics/
+- https://public.tableau.com/app/profile/amy3466/viz/Lego_Well_Played/Details
+- https://public.tableau.com/app/profile/brian.moore7221/viz/LEGOSets/LegoClassicBox-Front
 
-### Testing performed
+## Verification results and final submission check
 
-- Parsed all six HTML pages; 64 local references and anchors resolve, images have alt text, and IDs are unique.
-- Chromium offline rendering using inlined copies of local styles/images: all six pages at widths 1440, 390, and 320px (18 checks), with no horizontal overflow and all local images loading.
-- Tested game logic in Chromium: correct/incorrect guesses, clue reveal, points, streaks, give-up, final-round summary, difficulty selection, unique rounds, daily repeat, first daily result and best scores using a simulated localStorage object. No JavaScript exceptions during these tests. Native browser storage and actual file navigation were not testable in the restricted environment.
-- Public source listings were found for both external embeds, and the Tableau iframe format matches Tableau documentation. Their live playback and interactivity, external profile access, and GitHub Pages deployment have not been tested.
+Offline checks: 62 local file/anchor references passed; every page has links to all five pages; no projects.html references remain; all images and CSS files are present. All five pages rendered without page-level horizontal overflow at 1440, 390 and 320px (15 Chromium rendering checks with locally inlined test assets). Tested Tableau outer-frame fit, full-size overflow, right scroll and dashboard selection with external content blocked. The new assets are external CSS and local images in the actual deliverable, not inlined test assets. Browser network restrictions prevented testing the real GitHub deployment or the actual remote Tableau/YouTube content.
 
-## Sources and decisions to review
+After deployment:
+- [ ] Home displays navy design and portrait.
+- [ ] All five navigation links work on all pages.
+- [ ] Résumé contains correct personal and employment information.
+- [ ] Scratch page includes both photos, working anchors, nested list, independent CSS.
+- [ ] Play embedded YouTube video.
+- [ ] Interact with the embedded Tableau dashboard; select marks/filters and check both sides using sizing controls. Test alternate dashboard as well.
+- [ ] Play Movie Mystery and verify score persistence.
+- [ ] Test email and LinkedIn links.
+- [ ] Delete old Projects page and verify no navigation points to it.
+- [ ] Submit the requested live URLs (not repository URLs or ZIP files).
 
-- Professional content uses the uploaded 2027 résumé. The degree date range and 4.00 GPA are reproduced as supplied. The Tesla role replaces the older scratch résumé's inconsistent employer name. Review the unusually large 50,000+ daily labeling metric before publishing; it is copied from the résumé, not independently confirmed.
-- Academic project descriptions were chosen from previous coursework, with no invented results. Verify these descriptions match your actual work.
-- The family photo appears only on the scratch page. **All GitHub Pages pages and uploaded images are public, even if the homepage doesn't link to the scratch page.** Review whether you want this photo and your email online. Your phone number is omitted.
-- LEGO video: https://www.youtube.com/watch?v=nzXJSre6jAQ (official LEGO designer video).
-- Tableau Public: https://public.tableau.com/app/profile/michael.dunphy8764/viz/TheJoyofLEGO-IronViz2021/Dashboard — The Joy of LEGO, Michael Dunphy. Embed URL parameters: https://help.tableau.com/current/pro/desktop/en-us/embed_list.htm
-- Template: Start Bootstrap Personal, MIT license, copyright 2013–2023 Start Bootstrap. Bootstrap 5.2.3, MIT license. Original headers retained.
-- Movie game was written with AI assistance; review and personalize a few clues, styling details, or mechanics yourself to demonstrate your creative contribution. The scratch page was adapted from your original hand-coded About Me page; review the HTML and CSS so you can explain the nested list, anchors, custom styling and embeds.
+Professional website: https://calebeeb.github.io/26.7-Final-Web-Development-Project---Caleb-Payne/index.html
+Scratch page: https://calebeeb.github.io/26.7-Final-Web-Development-Project---Caleb-Payne/scratch.html
+App: https://calebeeb.github.io/26.7-Final-Web-Development-Project---Caleb-Payne/app.html
+
+Privacy reminder: GitHub Pages is public. Your family photo is visible on the LEGO page and your email/LinkedIn appear on professional pages, as requested. Verify résumé claims before publishing.
